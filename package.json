@@ -20,19 +20,19 @@
     "access": "public"
   },
   "devDependencies": {
-    "@babel/runtime-corejs2": "^7.1.5",
-    "babel-core": "^6.21.0",
-    "babel-loader": "^7.1.4",
-    "babel-preset-env": "^1.6.1",
-    "babel-preset-react": "^6.16.0",
-    "babel-preset-stage-0": "^6.24.1",
+    "@babel/core": "^7.29.7",
+    "@babel/plugin-transform-class-properties": "^7.27.1",
+    "@babel/preset-env": "^7.29.7",
+    "@babel/preset-react": "^7.28.5",
+    "@babel/runtime-corejs2": "^7.29.7",
+    "babel-loader": "^8.4.1",
     "css-loader": "^1.0.1",
     "node-sass": "^4.10.0",
     "path": "^0.12.7",
     "sass-loader": "^7.1.0",
     "style-loader": "^0.23.1",
     "webpack": "^4.20.2",
-    "webpack-cli": "^3.1.1"
+    "webpack-cli": "^3.3.12"
   },
   "dependencies": {
     "@wordpress/element": "^2.1.8",
@@ -45,7 +45,10 @@
     "d3-selection": "^1.3.2",
     "d3-shape": "^1.2.2",
     "d3-time-format": "^2.1.3",
-    "lodash": "^4.17.11",
+    "lodash": "^4.17.21",
     "prop-types": "^15.6.0"
+  },
+  "overrides": {
+    "form-data": "2.5.5"
   }
 }
